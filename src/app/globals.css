@@ -1,0 +1,7 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: linear-gradient(135deg, #1a0a10 0%, #2d1520 50%, #1a0a10 100%);
+  min-height: 100vh;
+  color: #f5e6ea;
+  font-family: Georgia, serif;
+}
